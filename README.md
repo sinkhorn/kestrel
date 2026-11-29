@@ -2,6 +2,10 @@
 
 **Live app:** https://kestrel-sar.web.app · **Benchmark:** https://kestrel-sar.web.app/#bench · Built for #BuildHybridAI 2026 with **Firebase AI Logic hybrid inference**.
 
+[![Kestrel demo video (2:39): click to watch on YouTube](https://img.youtube.com/vi/aN5gtS0zVmE/maxresdefault.jpg)](https://youtu.be/aN5gtS0zVmE)
+
+▶ **[Watch the 2:39 demo on YouTube](https://youtu.be/aN5gtS0zVmE)** (English subtitles available)
+
 When a hiker goes missing, volunteer search teams fly drones and come back with thousands of photos. A person in them is a few dozen pixels. Today people scan them by eye for hours, while the subject's chance of survival falls with every hour. The teams are in the mountains: **no internet, or a satellite link of a few kilobits per second**. Uploading one flight's photos to a cloud model over Iridium would take most of a day.
 
 Kestrel splits the search by **bandwidth**:

@@ -1,6 +1,6 @@
 # Devpost submission: Kestrel
 
-> Paste each section into the matching Devpost field. Numbers marked TBD are filled from the benchmark.
+> Paste each section into the matching Devpost field.
 
 ## Project name
 Kestrel
@@ -94,8 +94,8 @@ firebase-ai-logic, gemini-nano, gemini, chrome-prompt-api, firebase-app-check, f
 
 ## Links
 - Live app: https://kestrel-sar.web.app
-- Code: TBD
-- Video: TBD
+- Code: https://github.com/sinkhorn/kestrel
+- Video: https://youtu.be/aN5gtS0zVmE
 
 ## Credits
 Demo imagery: HERIDAL dataset (Božić-Štulić, Marušić, Gotovac, IJCV 2019), CC BY 3.0. The people in the frames are volunteers in a staged search exercise.
