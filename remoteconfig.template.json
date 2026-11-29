@@ -1,0 +1,151 @@
+{
+ "parameters": {
+  "cloud_model": {
+   "defaultValue": {
+    "value": "gemini-3.8-flash"
+   },
+   "description": "Cloud model for deep analysis of veiled letters",
+   "valueType": "STRING"
+  },
+  "cloud_fast_model": {
+   "defaultValue": {
+    "value": "gemini-3.5-flash-lite"
+   },
+   "description": "Cloud fallback for the quick first read when Nano is unavailable",
+   "valueType": "STRING"
+  },
+  "cloud_fallback_models": {
+   "defaultValue": {
+    "value": "gemini-3.5-flash-lite"
+   },
+   "description": "Comma-separated cloud models tried in order when the primary is overloaded",
+   "valueType": "STRING"
+  },
+  "cloud_timeout_ms": {
+   "defaultValue": {
+    "value": "30000"
+   },
+   "description": "Time budget for a cloud model before handing off to the next model in the chain",
+   "valueType": "NUMBER"
+  },
+  "nano_chunk_chars": {
+   "defaultValue": {
+    "value": "2400"
+   },
+   "description": "Chunk size for on-device PII detection",
+   "valueType": "NUMBER"
+  },
+  "nano_max_triage_chars": {
+   "defaultValue": {
+    "value": "6000"
+   },
+   "description": "Max chars sent to the quick first read",
+   "valueType": "NUMBER"
+  },
+  "allow_rules_only_fallback": {
+   "defaultValue": {
+    "value": "true"
+   },
+   "description": "Allow rules-only redaction (with user review) when Gemini Nano is unavailable",
+   "valueType": "BOOLEAN"
+  },
+  "require_review_before_cloud": {
+   "defaultValue": {
+    "value": "true"
+   },
+   "description": "Always show the review step before anything is sent",
+   "valueType": "BOOLEAN"
+  },
+  "analysis_prompt_version": {
+   "defaultValue": {
+    "value": "v3"
+   },
+   "description": "Prompt version tag",
+   "valueType": "STRING"
+  },
+  "kestrel_cloud_model": {
+   "defaultValue": {
+    "value": "gemini-3.8-flash"
+   },
+   "description": "Kestrel: cloud model that confirms crops and ranks text reports",
+   "valueType": "STRING"
+  },
+  "kestrel_cloud_fallbacks": {
+   "defaultValue": {
+    "value": "gemini-3.5-flash-lite"
+   },
+   "description": "Kestrel: comma-separated backup cloud models",
+   "valueType": "STRING"
+  },
+  "kestrel_cloud_timeout_ms": {
+   "defaultValue": {
+    "value": "12000"
+   },
+   "description": "Kestrel: time budget per cloud model before the backup",
+   "valueType": "NUMBER"
+  },
+  "kestrel_screen_keep": {
+   "defaultValue": {
+    "value": "12"
+   },
+   "description": "Kestrel: tiles per frame the pixel screen passes to Gemini Nano",
+   "valueType": "NUMBER"
+  },
+  "kestrel_grid": {
+   "defaultValue": {
+    "value": "8x6"
+   },
+   "description": "Kestrel: tile grid per frame (cols x rows)",
+   "valueType": "STRING"
+  },
+  "kestrel_nano_min_conf": {
+   "defaultValue": {
+    "value": "0.6"
+   },
+   "description": "Kestrel: minimum Gemini Nano confidence to queue a candidate",
+   "valueType": "NUMBER"
+  },
+  "kestrel_crop_px": {
+   "defaultValue": {
+    "value": "224"
+   },
+   "description": "Kestrel: longest side of a crop sent to the cloud",
+   "valueType": "NUMBER"
+  },
+  "kestrel_crop_quality": {
+   "defaultValue": {
+    "value": "0.62"
+   },
+   "description": "Kestrel: JPEG quality of uplinked crops",
+   "valueType": "NUMBER"
+  },
+  "kestrel_default_link": {
+   "defaultValue": {
+    "value": "iridium"
+   },
+   "description": "Kestrel: default simulated uplink",
+   "valueType": "STRING"
+  },
+  "kestrel_default_budget_kb": {
+   "defaultValue": {
+    "value": "64"
+   },
+   "description": "Kestrel: default uplink budget per mission (KB)",
+   "valueType": "NUMBER"
+  },
+  "kestrel_second_look": {
+   "defaultValue": {
+    "value": "true"
+   },
+   "description": "Kestrel: run Gemini Nano's skeptical second look on every candidate",
+   "valueType": "BOOLEAN"
+  },
+  "kestrel_cloud_fast_model": {
+   "defaultValue": {
+    "value": "gemini-3.5-flash-lite"
+   },
+   "description": "Kestrel: fast cloud model for per-tile inspection when the browser has no Gemini Nano",
+   "valueType": "STRING"
+  }
+ }
+}

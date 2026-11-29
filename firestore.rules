@@ -1,0 +1,39 @@
+rules_version = '2';
+// Shared by two apps in this Firebase project: Veil (users/{uid}/cases) and
+// Kestrel (kestrelMissions). Keep this file identical in both repos.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // ---- Veil: each user can only read/write their own veiled case history.
+    match /users/{uid}/cases/{caseId} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['id','createdAt','createdAtMs','docType','sender','urgency','lang','method','redacted','analysis'])
+        && request.resource.data.redacted is string
+        && request.resource.data.redacted.size() < 200000;
+    }
+
+    // ---- Kestrel: text-only mission boards. Anyone signed in who has the mission
+    // id (incident command) may read; only the field laptop that created it may write.
+    match /kestrelMissions/{missionId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null && request.resource.data.owner == request.auth.uid
+        && request.resource.data.keys().hasOnly(['owner','name','subject','frames','tiles','inspected','candidates','bytesUp','updatedAtMs']);
+      allow update: if request.auth != null && resource.data.owner == request.auth.uid
+        && request.resource.data.owner == request.auth.uid
+        && request.resource.data.keys().hasOnly(['owner','name','subject','frames','tiles','inspected','candidates','bytesUp','updatedAtMs']);
+
+      match /findings/{findingId} {
+        allow read: if request.auth != null;
+        allow create, update: if request.auth != null && request.resource.data.owner == request.auth.uid
+          && (resource == null || resource.data.owner == request.auth.uid)
+          && request.resource.data.keys().hasOnly(['owner','id','state','note','cloud','prio','atMs'])
+          && request.resource.data.note is string && request.resource.data.note.size() <= 200
+          && request.resource.data.cloud is string && request.resource.data.cloud.size() <= 200;
+      }
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

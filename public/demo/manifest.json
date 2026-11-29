@@ -1,0 +1,239 @@
+{
+ "name": "Exercise Dinara",
+ "area": "Croatia / Bosnia and Herzegovina karst",
+ "credit": "Demo frames: HERIDAL dataset (Bo\u017ei\u0107-\u0160tuli\u0107, Maru\u0161i\u0107, Gotovac, IJCV 2019), CC BY 3.0, resized. Staged search exercise: volunteers play lost persons.",
+ "subject": {
+  "name": "M. Horvat (fictional)",
+  "age": "52",
+  "profile": "Day hiker, overdue since 18:00",
+  "garments": [
+   {
+    "item": "top",
+    "color": "red",
+    "hex": "#c8302e"
+   },
+   {
+    "item": "trousers",
+    "color": "dark blue",
+    "hex": "#2a3550"
+   }
+  ],
+  "gear": "small light-coloured day-pack",
+  "lastSeen": "Trailhead car park, heading for the ridge",
+  "notes": "Possibly injured or resting off-trail; may be lying down under trees."
+ },
+ "frames": [
+  {
+   "file": "bli_0005.jpg",
+   "boxes": [
+    [
+     1010,
+     313,
+     1054,
+     366
+    ],
+    [
+     1861,
+     327,
+     1896,
+     362
+    ]
+   ]
+  },
+  {
+   "file": "bra_0001.jpg",
+   "boxes": [
+    [
+     471,
+     817,
+     516,
+     840
+    ]
+   ]
+  },
+  {
+   "file": "brk_0007.jpg",
+   "boxes": [
+    [
+     1121,
+     1381,
+     1147,
+     1437
+    ]
+   ]
+  },
+  {
+   "file": "brs_0003.jpg",
+   "boxes": [
+    [
+     224,
+     912,
+     272,
+     938
+    ]
+   ]
+  },
+  {
+   "file": "cab_0005.jpg",
+   "boxes": [
+    [
+     1953,
+     1104,
+     1999,
+     1153
+    ]
+   ]
+  },
+  {
+   "file": "cap_0002.jpg",
+   "boxes": [
+    [
+     236,
+     1152,
+     281,
+     1179
+    ]
+   ]
+  },
+  {
+   "file": "gro_0003.jpg",
+   "boxes": [
+    [
+     771,
+     1089,
+     809,
+     1171
+    ]
+   ]
+  },
+  {
+   "file": "med_0004.jpg",
+   "boxes": [
+    [
+     2119,
+     185,
+     2139,
+     214
+    ],
+    [
+     2091,
+     179,
+     2116,
+     204
+    ]
+   ]
+  },
+  {
+   "file": "mob_0005.jpg",
+   "boxes": [
+    [
+     924,
+     1335,
+     961,
+     1391
+    ]
+   ]
+  },
+  {
+   "file": "sb_0001.jpg",
+   "boxes": [
+    [
+     862,
+     633,
+     904,
+     660
+    ],
+    [
+     1233,
+     1350,
+     1272,
+     1376
+    ]
+   ]
+  },
+  {
+   "file": "bli_0006.jpg",
+   "boxes": [
+    [
+     1599,
+     514,
+     1638,
+     546
+    ],
+    [
+     932,
+     359,
+     971,
+     414
+    ]
+   ]
+  },
+  {
+   "file": "bra_0002.jpg",
+   "boxes": [
+    [
+     434,
+     1672,
+     482,
+     1706
+    ]
+   ]
+  },
+  {
+   "file": "brk_0009.jpg",
+   "boxes": [
+    [
+     1849,
+     661,
+     1908,
+     698
+    ]
+   ]
+  },
+  {
+   "file": "brs_0004.jpg",
+   "boxes": [
+    [
+     1296,
+     387,
+     1314,
+     421
+    ]
+   ]
+  },
+  {
+   "file": "cab_0003.jpg",
+   "boxes": [
+    [
+     1653,
+     607,
+     1678,
+     658
+    ],
+    [
+     1241,
+     744,
+     1257,
+     766
+    ]
+   ]
+  },
+  {
+   "file": "cap_0001.jpg",
+   "boxes": [
+    [
+     1136,
+     859,
+     1172,
+     925
+    ],
+    [
+     1382,
+     688,
+     1415,
+     764
+    ]
+   ]
+  }
+ ]
+}

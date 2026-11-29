@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "veil-letters-2026"
+  },
+  "targets": {
+    "veil-letters-2026": {
+      "hosting": {
+        "kestrel": [
+          "kestrel-sar"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
